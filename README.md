@@ -7,7 +7,7 @@ Password generator with info display
 
 Very funny moments: 
 
-![generator-3000](1.jpg, 2.jpg)
+![generator-3000](2.jpg)![generator-300](3.jpg)
 
 Formulas used in the software:
 
