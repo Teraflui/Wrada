@@ -1,14 +1,5 @@
-# generator-3000
+# Wrada
 
-Password generator with info display
+Wrada is a terminal game you must to fuck the sexy succuc this is first version and she have many bugs and unrelease features
 
-![generator-3000](1.jpg)
-
-
-Very funny moments: 
-
-![generator-3000](2.jpg)![generator-300](3.jpg)
-
-Formulas used in the software:
-
-![generator-3000](4.jpg)
+![Wrada](5.jpg)
